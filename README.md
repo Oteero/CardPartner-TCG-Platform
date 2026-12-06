@@ -38,6 +38,6 @@ Al no estar desplegada en producción, puedes ejecutar esta aplicación en un en
 Este proyecto fue desarrollado íntegramente como práctica para la asignatura de Servicios y Sistemas Web (Grado en Ingeniería Informática, Universidad de Valladolid) por el Grupo 33. 
 Debido a la migración del repositorio original para su publicación en este portafolio, el historial de *commits* no refleja la autoría conjunta. Los desarrolladores del sistema son:
 *   **Marcos Álvarez Fulconis:** Frontend (Vistas de cartas, apartado social y navegabilidad general).
-*   **Sergio Otero García:** Frontend (Vistas de mazos, login, registro y constructor de mazos).
+*   [**Sergio Otero García**](https://github.com/Oteero): Frontend (Vistas de mazos, login, registro y constructor de mazos).
 *   **Álvaro López Primo:** Backend & BBDD (Esquema MariaDB, automatización de scripts locales y población de datos).
 *   **Edgar Santiesteban Mendo:** Backend & BBDD (Clases del modelo, diseño de arquitectura, creación de DAOs, DTOs y modelo Entidad-Relación).
