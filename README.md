@@ -102,8 +102,8 @@
 
 ### 1. Clonar el repositorio
 ```bash
-git clone https://github.com/Oteero/CardPartner-TCG-Platform-fork-old.git
-cd CardPartner-TCG-Platform-fork-old
+git clone https://github.com/Oteero/CardPartner-TCG-Platform.git
+cd CardPartner-TCG-Platform
 ```
 
 ### 2. Base de datos (MariaDB)
